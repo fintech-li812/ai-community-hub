@@ -1,10 +1,12 @@
-# 跨高校AI知识共建社区
+# 跨高校 AI 知识共建社区（Intercollegiate AI Commons）
 
-我们希望把不同高校同学在 AI 学习、科研和项目实践中积累的经验整理成一份长期更新的公共资料库。这里欢迎分享一篇读懂的论文、一份能复现的部署笔记、一个好用的开源项目，也欢迎展示原创作品或交流还在探索的研究问题。
+因一次比赛而相识，因共同的热爱而同行。
 
-社区发起于高校 AI 竞赛后的交流。所有人都可以浏览，登录 GitHub 后即可通过 Issue 或 Pull Request 投稿。欢迎不同学校、专业和学习阶段的朋友参与。
+这个公共知识库缘起于首届千问办公大赛决赛队伍成员的自发交流。比赛结束后，我们还想知道，大家最近在读什么、做什么，又遇到了哪些值得一起琢磨的问题。
 
-[我要投稿](https://github.com/fintech-li812/ai-community-hub/issues/new/choose) · [上传与使用指南](CONTRIBUTING.md) · [查看已有投稿](https://github.com/fintech-li812/ai-community-hub/issues)
+你可以分享一篇读懂的论文，讲讲项目里走过的弯路，也可以提出一个还没想明白的问题。不同专业背景的朋友，常常能看到同一个问题的另一面。来这里看看也很好。投稿自愿，每个人都有平等的发言机会，无论学校、专业、年级或比赛名次。
+
+[浏览九个板块](#九个板块) · [分享资料或作品](https://github.com/fintech-li812/ai-community-hub/issues/new/choose) · [查看已有投稿](https://github.com/fintech-li812/ai-community-hub/issues) · [查看上传指南](CONTRIBUTING.md)
 
 ## 九个板块
 
@@ -20,18 +22,25 @@
 | [🏆 Competitions](competitions/) | 竞赛经验与项目复盘 | 分享参赛作品、答辩材料、演示、备赛经验和项目复盘。 |
 | [🌍 AI Applications](ai-applications/) | AI 跨学科应用 | 收录 AI 在金融、医疗、教育等领域的行业案例和原创应用，关注业务场景与效果验证。 |
 
-遇到跨板块内容时，按读者最想查找的主题选一个主板块，再在介绍里补上相关链接。例如，金融风控项目可放在 AI Applications，竞赛答辩经验可放在 Competitions。
+同一份跨领域资料选一个主板块归档，并从其他相关板块链接回来。
+
+## 参与共识
+
+自愿参与、人人平等、开放共享、独立思考、包容成长、自由合作。欢迎保留不同意见，也请给彼此留下继续思考的空间。[社区共识](COMMUNITY.md) · [行为准则](CODE_OF_CONDUCT.md) · [维护与决策](GOVERNANCE.md) · [致谢与署名](ACKNOWLEDGEMENTS.md)
+
+## 公开范围
+
+仓库对所有人开放。提交后，正文、附件和 GitHub 账号记录可能被群外的人看到。请先移除密钥、个人信息和未获授权的材料。只想在群内交流的内容请留在群内。
 
 ## 怎么使用
 
-1. **找资料**。从上表进入板块，查看分类索引。想按文件名查找，使用仓库的 **Go to file**。
-2. **收藏资源**。点仓库右上角的 **Star**，也可以直接把对应板块的链接分享给同学。
-3. **交流和补充**。在 **Issues** 查看正在讨论的投稿。可以在相关条目下补充来源、反馈复现结果或提问。
+- **只读浏览**。打开上面的板块，查看已有条目，无需登录。也可以用仓库的 **Go to file** 按文件名查找。
+- **参与讨论**。在 [Issues](https://github.com/fintech-li812/ai-community-hub/issues) 里查看已有投稿，登录后可以提问、补充来源或反馈复现结果。
+- **收藏社区**。登录后可以点仓库右上角的 **Star**，也可以直接分享板块链接。
 
 ## 怎么上传
 
-- **首次投稿用 Issue**。点击[我要投稿](https://github.com/fintech-li812/ai-community-hub/issues/new/choose)，选择模板，在正文填写板块、名称、简介与来源。可以附 GitHub 支持的文件，或贴一个可公开访问的链接。维护者审核后会把合适的内容归入相应板块。
-- **归档原文件用 Pull Request**。先 **Fork**，在自己的副本中打开对应板块，通过 **Add file → Upload files** 上传，再向本仓库的 `main` 提交 Pull Request。推荐开源项目时也可以直接编辑板块索引，补上原仓库链接。
-- **文档格式**。仓库可归档 Markdown、PDF、Word、PPT、Excel、CSV、图片等。网页上传到仓库每个文件上限为 25 MiB，超出时请贴公开访问链接。公开前请核对分享权限并去除个人信息和密钥。
+- **第一次分享**。点[分享资料或作品](https://github.com/fintech-li812/ai-community-hub/issues/new/choose)，选模板，写个标题、简短介绍和来源。资料或作品可以贴链接、上传可公开的附件或直接写正文。原创观点可直接写在正文。
+- **直接归档**。Fork 之后在副本中上传原文件或改索引，再用 Pull Request 提交。想请群友代为整理时，先确认公开版本、范围和署名。
 
 [查看逐步操作与投稿示例](CONTRIBUTING.md)

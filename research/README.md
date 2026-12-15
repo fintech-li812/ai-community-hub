@@ -2,16 +2,20 @@
 
 讨论选题、研究问题、实验设计和阶段性探索，方便寻找相关研究与交流伙伴。
 
-[返回社区首页](../README.md) · [投稿到此板块](https://github.com/fintech-li812/ai-community-hub/issues/new?template=document.md) · [上传与使用指南](../CONTRIBUTING.md)
-
 ## 投稿时建议提供
 
-写明研究问题、相关工作、可用数据、对照方法和评估指标。欢迎列出希望讨论的环节。 在投稿的「板块」一栏填写 **Research**。
+欢迎科研问题、实验设想和自愿合作提议。注明探索阶段及希望讨论的问题。
+
+在[投稿模板](https://github.com/fintech-li812/ai-community-hub/issues/new?template=document.md)中填写 **Research**。也可通过 Pull Request 补入索引，步骤见[上传与使用指南](../CONTRIBUTING.md)。
 
 ## 收录索引
+
+目前暂无正式收录条目。新增条目请保留标题链接、简短介绍及来源，推荐人与原作者分别标注。
 
 ### 研究选题
 
 ### 实验设计与数据
 
 ### 阶段性探索
+
+[返回社区首页](../README.md)
