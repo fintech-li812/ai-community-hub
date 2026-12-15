@@ -1,15 +1,21 @@
 ---
 name: "推荐开源项目"
-about: "推荐值得收藏的开源仓库。"
+about: "收藏优质开源项目并说明推荐理由。"
 title: "[开源推荐] "
 ---
 
-## 项目名称与原仓库链接
+## 所属板块
 
-## 用途与推荐理由
+<!-- Papers / Foundations / AI Agents / Engineering / Awesome Projects / Insights / Research / Competitions / AI Applications -->
 
-## 适合的场景及分类
+## 名称与简介
 
-## 许可证
+默认推荐到 Awesome Projects。请附原仓库，注明许可证（待核实也可），并写一两句推荐理由。
 
-若还未核实，可注明待确认。
+## 公开链接或附件
+
+<!-- 可以把 GitHub 支持的附件拖进正文。大文件或不支持的格式可以填公开链接。 -->
+
+## 作者、来源与分享许可
+
+- [ ] 我确认提交的内容可以公开分享。
