@@ -6,7 +6,20 @@
 
 你可以分享一篇读懂的论文，讲讲项目里走过的弯路，也可以提出一个还没想明白的问题。不同专业背景的朋友，常常能看到同一个问题的另一面。来这里看看也很好。投稿自愿，每个人都有平等的发言机会，无论学校、专业、年级或比赛名次。
 
-[浏览九个板块](#九个板块) · [聊聊这些问题](#大家最近在想什么) · [分享资料或作品](https://github.com/fintech-li812/ai-community-hub/issues/new/choose) · [查看已有投稿](https://github.com/fintech-li812/ai-community-hub/issues) · [查看上传指南](CONTRIBUTING.md)
+[去讨论区](https://github.com/fintech-li812/ai-community-hub/discussions) · [浏览九个板块](#九个板块) · [分享资料或作品](https://github.com/fintech-li812/ai-community-hub/issues/new/choose) · [查看上传指南](CONTRIBUTING.md)
+
+## 十强队伍试运行
+
+首轮邀请首届千问办公 AI 挑战赛十强队伍的伙伴一起试用。直接打开链接即可浏览，登录 GitHub 后可以发帖、回复或投稿。社区公开，首轮邀请面向十强队伍，参与和分享均由本人决定。
+
+| 我想做什么 | 从哪里开始 |
+| --- | --- |
+| 交流近况、提问或找人一起试项目 | [讨论区](https://github.com/fintech-li812/ai-community-hub/discussions) |
+| 查论文、看往期经验或找开源项目 | [九个板块](#九个板块) |
+| 分享笔记、作品或一条推荐链接 | [投稿入口](https://github.com/fintech-li812/ai-community-hub/issues/new/choose) |
+| 跟进资料是否收录 | [已有投稿](https://github.com/fintech-li812/ai-community-hub/issues) |
+
+第一次来，可以从[这些开场问题](#大家最近在想什么)挑一个，在讨论区讲一次真实经历，也可以先看看别人在聊什么。
 
 ## 九个板块
 
@@ -84,7 +97,7 @@
 ## 怎么使用
 
 - **只读浏览**。打开上面的板块，查看已有条目，无需登录。也可以用仓库的 **Go to file** 按文件名查找。
-- **参与讨论**。在 [Issues](https://github.com/fintech-li812/ai-community-hub/issues) 里查看已有投稿，登录后可以提问、补充来源或反馈复现结果。
+- **参与讨论**。在 [Discussions](https://github.com/fintech-li812/ai-community-hub/discussions) 提问、分享近况、交流作品或发起自愿合作。针对某条投稿补来源或反馈复现结果，可回复[原 Issue](https://github.com/fintech-li812/ai-community-hub/issues)。
 - **收藏社区**。登录后可以点仓库右上角的 **Star**，也可以直接分享板块链接。
 
 ## 怎么上传

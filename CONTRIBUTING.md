@@ -1,6 +1,6 @@
 # 上传与使用指南
 
-从[首页](README.md)浏览九个板块，只读无需登录。欢迎自愿分享，也欢迎在[已有投稿](https://github.com/fintech-li812/ai-community-hub/issues)里提问、补充和纠错。
+从[首页](README.md)浏览九个板块，只读无需登录。交流经验、发问或找伙伴请用[讨论区](https://github.com/fintech-li812/ai-community-hub/discussions)。希望把资料或作品收录进公共索引时，请走下列投稿流程。已有条目的来源补充和勘误可以回复[原投稿](https://github.com/fintech-li812/ai-community-hub/issues)。
 
 **公开提醒**　仓库内容面向所有人。正文、附件和 GitHub 账号记录可能被群外的人看到。请移除密钥、个人信息和未获授权的材料。想留在群内交流的内容请留在群内。
 
